@@ -2,4 +2,4 @@
 https://es.wikipedia.org/wiki/Portada
 https://developer.mozilla.org/es/
 https://jolafgdpscore.netlify.app/
-https://gdpshost1.alwaysdata.net/
+https://gdpshost1.alwaysdata.net
